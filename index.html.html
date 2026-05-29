@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ITDA Utnoor Career Opportunities</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --primary: #0b3d91;
+    --secondary: #ffb703;
+    --dark-blue: #001b48;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f5f7fb;
+    color: #222;
+    overflow-x: hidden;
+}
+
+/* TOP BAR */
+.top-bar {
+    background: #002b70;
+    color: white;
+    padding: 10px 8%;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    font-size: 14px;
+}
+/* ABOUT SECTION */
+.about-section{
+    padding:60px 8%;
+}
+
+.about-box{
+    background:white;
+    padding:40px;
+    border-radius:18px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.08);
+    line-height:1.9;
+}
+
+.about-box h2{
+    color:var(--primary);
+    margin-bottom:20px;
+    font-size:32px;
+}
+
+.about-box p{
+    color:#444;
+    font-size:17px;
+}
+/* FACILITIES */
+.facilities{
+    padding:60px 8%;
+    background:#f8f9fc;
+}
+
+.facility-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.facility-card{
+    background:white;
+    border-radius:18px;
+    padding:30px 20px;
+    text-align:center;
+    box-shadow:0 6px 18px rgba(0,0,0,0.08);
+    transition:0.3s;
+    cursor:pointer;
+}
+
+.facility-card:hover{
+    transform:translateY(-8px);
+    background:var(--primary);
+    color:white;
+}
+
+.facility-card img{
+    width:70px;
+    height:70px;
+    margin-bottom:18px;
+}
+
+.facility-card h3{
+    font-size:20px;
+    margin-bottom:10px;
+}
+
+.facility-card p{
+    font-size:14px;
+    line-height:1.6;
+}
+/* FOOTER */
+.footer{
+    background:var(--dark-blue);
+    color:white;
+    padding:50px 8% 20px;
+    margin-top:60px;
+}
+
+.footer-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:40px;
+    margin-bottom:30px;
+}
+
+.footer h3{
+    margin-bottom:18px;
+    color:var(--secondary);
+    font-size:22px;
+}
+
+.footer p{
+    line-height:1.8;
+    color:#ddd;
+}
+
+.social-icons{
+    display:flex;
+    gap:15px;
+    margin-top:20px;
+}
+
+.social-icons a{
+    width:45px;
+    height:45px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:50%;
+    background:white;
+    transition:0.3s;
+}
+
+.social-icons a:hover{
+    transform:translateY(-5px);
+    background:var(--secondary);
+}
+
+.social-icons img{
+    width:22px;
+    height:22px;
+}
+
+.footer-bottom{
+    border-top:1px solid rgba(255,255,255,0.2);
+    padding-top:20px;
+    text-align:center;
+    font-size:14px;
+    color:#ccc;
+}
+/* NAV */
+nav {
+    background: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 55px;
+    margin-right: 15px;
+}
+
+.logo h2 {
+    color: var(--primary);
+    font-size: 35px;
+}
+
+.logo h2 span {
+    display: block;
+    color: var(--secondary);
+    font-size: 35px;
+}
+
+
+/* HERO */
+.hero {
+    height: 70vh;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    overflow: hidden;
+}
+
+
+/* HERO */
+.hero{
+    height:70vh;
+    position:relative;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    overflow:hidden;
+}
+
+/* ANIMATED BACKGROUND */
+.hero::before{
+    content:"";
+    position:absolute;
+    inset:0;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url('https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=1200&q=80');
+
+    background-size:cover;
+    background-position:center;
+    z-index:1;
+
+    animation:heroZoom 18s ease-in-out infinite;
+}
+
+/* OPTIONAL MOVING LIGHT EFFECT */
+.hero::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:linear-gradient(
+        120deg,
+        rgba(255,255,255,0.05),
+        rgba(255,255,255,0),
+        rgba(255,255,255,0.05)
+    );
+
+    z-index:1;
+    animation:shine 8s linear infinite;
+}
+
+/* HERO CONTENT */
+.hero-content{
+    position:relative;
+    z-index:2;
+}
+
+/* BACKGROUND ZOOM ANIMATION */
+@keyframes heroZoom{
+
+    0%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.08);
+    }
+
+    100%{
+        transform:scale(1);
+    }
+}
+
+
+.hero > div {
+    position: relative;
+    z-index: 2;
+}
+
+section {
+    padding: 60px 8%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+/* UPDATES */
+.notice {
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    height: 55px;
+    background: linear-gradient(100deg, #ffc700, #ffb700);
+    position:relative;
+}
+
+/* LEFT BLUE LABEL */
+.notice-label{
+    background:var(--dark-blue);
+    color:#fff56a;
+    height:100%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:0 35px;
+    font-weight:600;
+    white-space:nowrap;
+    position:relative;
+    z-index:5;
+    min-width:220px;
+}
+
+
+.notice-track {
+    display: flex;
+    white-space: nowrap;
+    position: absolute;
+    width: 100%;
+    animation: scrollleft 25s linear infinite;
+}
+
+.notice-track span {
+    margin-right: 50px;
+    font-weight: 600;
+}
+
+@keyframes scrollleft {
+    0% { transform: translateX(100%); }
+    100% { transform: translateX(-100%); }
+}
+
+/* SHOWCASE */
+.showcase-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.showcase-item {
+    background: white;
+    padding: 12px;
+    border-radius: 15px;
+}
+
+.showcase-item img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.img-title {
+    text-align: center;
+    margin-top: 12px;
+    font-weight: 600;
+}
+</style>
+</head>
+
+<body>
+
+    
+</div>
+
+<div class="top-bar">
+    <div>📞 +91 9052253357 | ✉ lakshya@gmail.com</div>
+    <div>📍 Utnoor, Adilabad District, Telangana</div>
+</div>
+
+<nav>
+    <div class="logo">
+        <img src="https://utnoortribalbedcollege.com/image005.jpg">
+        <h2>ITDA-UTNOOR <span>CAREER OPPORTUNITIES</span></h2>
+    </div>
+</nav>
+
+<section class="hero">
+
+    <div>
+        <h1>Empowering Tribal Youth Through Employment</h1>
+        <p>Employment • Skills • Growth</p>
+    </div>
+</section>
+
+<!-- UPDATES -->
+<div class="notice">
+    <div class="notice-track" id="updates-container"></div>
+    <div class="notice-label">Latest Updates</div>
+    
+</div>
+<!-- FACILITIES -->
+<section class="facilities">
+
+    <div class="section-title">
+        <h2>Our Facilities</h2>
+    </div>
+
+    <div class="facility-grid">
+
+
+        <!-- COMPUTER LAB -->
+        <div class="facility-card">
+            <img src="https://cdn-icons-png.flaticon.com/512/1048/1048953.png">
+
+            <h3>Computer Lab</h3>
+
+            <p>
+                High-quality computer systems with internet and practical training.
+            </p>
+        </div>
+
+        <!-- LIBRARY -->
+        <div class="facility-card">
+            <img src="https://cdn-icons-png.flaticon.com/512/2232/2232688.png">
+
+            <h3>Library</h3>
+
+            <p>
+                Large collection of educational books and competitive materials.
+            </p>
+        </div>
+
+        <!-- SPORTS -->
+        <div class="facility-card">
+            <img src="https://cdn-icons-png.flaticon.com/512/857/857455.png">
+
+            <h3>Sports Training</h3>
+
+            <p>
+                Indoor and outdoor sports facilities for physical development.
+            </p>
+        </div>
+
+        <!-- HOSTEL -->
+        <div class="facility-card">
+            <img src="https://cdn-icons-png.flaticon.com/512/619/619153.png">
+
+            <h3>Hostel Facility</h3>
+
+            <p>
+                Safe and comfortable accommodation for students.
+            </p>
+        </div>
+
+        <!-- PLACEMENTS -->
+        <div class="facility-card">
+            <img src="https://cdn-icons-png.flaticon.com/512/1995/1995574.png">
+
+            <h3>Placement Support</h3>
+
+            <p>
+                Career guidance, interview preparation, and job assistance.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+<section id="showcase">
+    <div class="section-title">
+        <h2>Showcase</h2>
+    </div>
+    <div class="showcase-grid" id="showcaseContainer"></div>
+</section>
+
+
+    </div>
+
+</section>
+<script>
+
+function loadUpdates() {
+    let data = JSON.parse(localStorage.getItem("site_updates")) || [];
+
+    if (!Array.isArray(data) || data.length === 0) {
+        data = [
+            { text: "Admissions Open for 2026 Batch" },
+            { text: "Skill Development Programs Started" }
+        ];
+    }
+
+    document.getElementById("updates-container").innerHTML =
+        data.map(item => `<span>${item.text}</span>`).join("");
+}
+
+function loadShowcase() {
+    let data = JSON.parse(localStorage.getItem("site_showcase")) || [];
+
+    if (!Array.isArray(data) || data.length === 0) {
+        data = [
+            { image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3", title: "Campus" },
+            { image: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f", title: "Training" }
+        ];
+    }
+
+    document.getElementById("showcaseContainer").innerHTML =
+        data.map(item => `
+            <div class="showcase-item">
+                <img src="${item.image}">
+                <p class="img-title">${item.title}</p>
+            </div>
+        `).join("");
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+    loadUpdates();
+    loadShowcase();
+});
+
+</script>
+<!-- ABOUT US -->
+<section class="about-section">
+
+    <div class="about-box">
+
+        <h2>About Us</h2>
+
+        <p>
+            ITDA Utnoor Career Opportunities is dedicated to empowering tribal youth
+            through quality education, employment guidance, skill development programs,
+            and career-oriented training initiatives. Our mission is to provide students
+            with modern learning opportunities, professional mentorship, and placement
+            support to help them build successful futures.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- CONTACT -->
+        <div>
+            <h3>Contact Us</h3>
+
+            <p>
+                📍 ITDA Utnoor, Adilabad District, Telangana
+            </p>
+
+            <p>
+                📞 +91 9052253357
+            </p>
+
+            <p>
+                ✉ info@itdautnoor.org
+            </p>
+        </div>
+
+        <!-- SOCIAL -->
+        <div>
+            <h3>Follow Us</h3>
+
+            <div class="social-icons">
+
+                <!-- FACEBOOK -->
+                <a href="#">
+                    <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png">
+                </a>
+
+                <!-- INSTAGRAM -->
+                <a href="#">
+                    <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png">
+                </a>
+
+                <!-- YOUTUBE -->
+                <a href="#">
+                    <img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png">
+                </a>
+
+                <!-- TWITTER -->
+                <a href="#">
+                    <img src="https://cdn-icons-png.flaticon.com/512/733/733579.png">
+                </a>
+
+            </div>
+        </div>
+
+    </div>
+
+    <!-- COPYRIGHT -->
+    <div class="footer-bottom">
+        © 2026 ITDA Utnoor Career Opportunities. All Rights Reserved.
+    </div>
+
+</footer>
+</body>
+</html>
